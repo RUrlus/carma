@@ -1,4 +1,4 @@
 sphinx
 sphinx-rtd-theme
 sphinxcontrib-napoleon
-docutils<0.18
+docutils>=0.23.1
